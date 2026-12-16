@@ -16,9 +16,13 @@ public class MenuPrincipal extends javax.swing.JDialog {
      * Creates new form MenuPrincipal
      */
     public MenuPrincipal(java.awt.Frame parent, boolean modal) {
-        super(parent, modal);
-        initComponents();
-    }
+    super(parent, modal);
+    initComponents();
+    setContentPane(new com.mycompany.proyectofinalpoo_udo.inicio.InterfazInicio());
+    pack();
+    setMinimumSize(new java.awt.Dimension(1000, 680));
+    setLocationRelativeTo(parent);
+}
 
     /**
      * This method is called from within the constructor to initialize the form.
